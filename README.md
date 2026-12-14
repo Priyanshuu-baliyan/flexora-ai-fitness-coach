@@ -18,7 +18,7 @@ A full-stack AI-powered fitness coaching platform built with React, Express, Mon
 |-------|------|
 | Frontend | React 18, Vite 5, Tailwind CSS 3, Recharts |
 | Backend | Node.js, Express 4, MongoDB, Mongoose |
-| AI | Groq API (llama-3.3-70b-versatile), Hugging Face |
+| AI | Groq API (openai/gpt-oss-20b), Hugging Face |
 | Deploy | Vercel, Render, MongoDB Atlas |
 
 ## Getting Started

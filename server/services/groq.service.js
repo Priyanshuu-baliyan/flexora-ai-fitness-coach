@@ -17,7 +17,7 @@ const generateCompletion = async (systemPrompt, userPrompt, options = {}) => {
     const {
       temperature = 0.7,
       max_tokens = 4096,
-      model = process.env.GROQ_MODEL || 'llama-3.1-8b-instant',
+      model = process.env.GROQ_MODEL || 'openai/gpt-oss-20b',
     } = options;
 
     // Build messages array
