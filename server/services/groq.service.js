@@ -17,7 +17,7 @@ const generateCompletion = async (systemPrompt, userPrompt, options = {}) => {
     const {
       temperature = 0.7,
       max_tokens = 4096,
-      model = 'llama-3.3-70b-versatile',
+      model = process.env.GROQ_MODEL || 'llama-3.1-8b-instant',
     } = options;
 
     // Build messages array
