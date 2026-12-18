@@ -16,7 +16,7 @@ const generateCompletion = async (systemPrompt, userPrompt, options = {}) => {
   try {
     const {
       temperature = 0.7,
-      max_tokens = 4096,
+      max_tokens = 8192,
       model = process.env.GROQ_MODEL || 'openai/gpt-oss-20b',
     } = options;
 
